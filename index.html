@@ -5,15 +5,138 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Your Victorian World</title>
+
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lora:wght@400;500;600&family=Pinyon+Script&display=swap"
         rel="stylesheet">
+
     <link rel="stylesheet" href="./output.css">
 </head>
 
 <body class="bg-parchment text-ink font-body">
 
+    <!-- Navbar -->
+    <header class="bg-ivory border-b border-gold/40">
 
+        <div class="max-w-[1280px] mx-auto px-5 py-4 flex items-center justify-between gap-3">
+
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center gap-3">
+
+                <img src="./images/logo.svg" alt="Your Victorian World Logo"
+                    class="w-[46px] h-[54px] shrink-0 object-contain">
+
+                <div>
+                    <h2 class="font-heading text-lg sm:text-2xl font-semibold">
+                        Your Victorian World
+                    </h2>
+
+                    <p class="text-xs text-sepia tracking-[0.15em]">
+                        1837 — 1901
+                    </p>
+                </div>
+
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-5 xl:gap-9 text-sm tracking-[0.12em]">
+
+                <a href="wardrobe.html" class="hover:text-claret">
+                    WARDROBE
+                </a>
+
+                <a href="treasures.html" class="hover:text-claret">
+                    TREASURES
+                </a>
+
+                <a href="letters.html" class="hover:text-claret">
+                    LETTERS &amp; INK
+                </a>
+
+                <a href="lifestyle.html" class="hover:text-claret">
+                    LIFESTYLE
+                </a>
+
+            </nav>
+
+            <!-- Navbar Actions -->
+            <div class="flex items-center gap-3">
+
+                <!-- Search Icon -->
+                <a href="#" aria-label="Search"
+                    class="hidden sm:flex w-11 h-11 items-center justify-center rounded-full border border-gold/70 hover:bg-parchment transition-colors">
+
+                    <svg class="w-[18px] h-[18px]" viewBox="0 0 18 18" fill="none" stroke="currentColor"
+                        stroke-width="1.5" aria-hidden="true">
+
+                        <circle cx="7" cy="7" r="4.5" />
+                        <path d="M10.5 10.5L15 15" />
+
+                    </svg>
+
+                </a>
+
+                <!-- Heart Icon -->
+                <a href="collection.html" aria-label="My Collection"
+                    class="hidden sm:flex w-11 h-11 items-center justify-center rounded-full border border-gold/70 text-claret hover:bg-parchment transition-colors">
+
+                    <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.8" aria-hidden="true">
+
+                        <path
+                            d="M20.8 8.6c0 4.1-8.8 9.6-8.8 9.6S3.2 12.7 3.2 8.6a4.8 4.8 0 0 1 8.8-2.7 4.8 4.8 0 0 1 8.8 2.7Z" />
+
+                    </svg>
+
+                </a>
+
+                <!-- Sign In -->
+                <a href="sign-in.html"
+                    class="hidden lg:block text-sm font-medium text-claret whitespace-nowrap hover:underline">
+
+                    SIGN IN
+
+                </a>
+
+                <!-- Mobile Menu -->
+                <details class="relative lg:hidden">
+
+                    <summary aria-label="Open navigation"
+                        class="list-none cursor-pointer w-11 h-11 flex items-center justify-center rounded-full border border-gold/70">
+
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                            aria-hidden="true">
+
+                            <path d="M4 6h16M4 12h16M4 18h16" />
+
+                        </svg>
+
+                    </summary>
+
+                    <nav
+                        class="absolute right-0 top-14 z-20 w-56 bg-ivory border border-gold p-4 flex flex-col gap-4 text-sm">
+
+                        <a href="wardrobe.html" class="hover:text-claret">Wardrobe</a>
+
+                        <a href="treasures.html" class="hover:text-claret">Treasures</a>
+
+                        <a href="letters.html" class="hover:text-claret">Letters &amp; Ink</a>
+
+                        <a href="lifestyle.html" class="hover:text-claret">Lifestyle</a>
+
+                        <a href="collection.html" class="hover:text-claret">My Collection</a>
+
+                        <a href="sign-in.html" class="text-claret">Sign In</a>
+
+                    </nav>
+
+                </details>
+
+            </div>
+
+        </div>
+
+    </header>
 
 </body>
 
