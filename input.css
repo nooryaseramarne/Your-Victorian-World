@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+@theme {
+    --color-parchment: #F6EEDD;
+    --color-ivory: #FBF6EA;
+    --color-claret: #6B1F33;
+    --color-deep: #2B1118;
+    --color-gold: #B08D3C;
+    --color-light-gold: #D9B96A;
+    --color-ink: #2B2118;
+    --color-sepia: #5C4B3B;
+    --color-sage: #4F6B52;
+
+    --font-heading: "Cormorant Garamond", serif;
+    --font-body: "Lora", serif;
+    --font-script: "Pinyon Script", cursive;
+}
